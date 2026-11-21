@@ -97,7 +97,6 @@ in
     bitwarden-desktop
     kdePackages.ksshaskpass
     obs-studio
-    qutebrowser
     spotify
     telegram-desktop
     onlyoffice-desktopeditors
