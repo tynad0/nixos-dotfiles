@@ -95,6 +95,7 @@ in
     yazi
 
     bitwarden-desktop
+    teams-for-linux
     kdePackages.ksshaskpass
     obs-studio
     spotify
