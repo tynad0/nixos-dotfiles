@@ -94,6 +94,7 @@ in
     xdg-utils
     yazi
 
+    stellarium
     bitwarden-desktop
     teams-for-linux
     kdePackages.ksshaskpass

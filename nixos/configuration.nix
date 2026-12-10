@@ -122,7 +122,7 @@
 
   #GAME
   programs.steam = {
-    enable = true;
+    enable = false;
   };
 
   fonts.packages = with pkgs; [
